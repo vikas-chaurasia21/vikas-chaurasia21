@@ -114,7 +114,7 @@ A full-stack application that processes transactions, calculates user scores, an
   <a href="https://github.com/vikas-chaurasia21/transaction-ranking-system">
     <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://transaction-ranking-system-lja61vj0x-vv21.vercel.app/">
+  <a href="https://transaction-ranking-system-vv21.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Visit-2EA44F?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
